@@ -1,8 +1,10 @@
 # VSH hópverkefni
 _Steinar, Jóhann og Páll_
 
-## Verkaplan/skipting: verkin voru skipt í þrennt þar sem að Jóhann sá um allt varðandi Overwatch,
-Páll sá um allt sem var um Battlefield 1 og Steinar sá um allt tengt CS:GO.
+## Verkaplan/skipting: verkin voru skipt í þrennt:
+Jóhann sá um allt varðandi Overwatch síðunna.
+Páll sá um allt sem var um Battlefield 1 síðunna.
+Steinar sá um allt tengt CS:GO síðunni.
 
 Jóhann mætti í alla tímana.
 Páll missti af einum tíma.
